@@ -1,0 +1,6 @@
+{
+  "outputDirectory": "dist/restaurante-frontend/browser",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
